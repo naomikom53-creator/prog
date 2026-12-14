@@ -18,10 +18,10 @@ void print_complex(Complex z) {
         printf("%.4lf - %.4lfi", z.re, -z.im);
 }
 
-/* �QUATION 1er DEGR� : ax + b = 0*/
+/* EQUATION 1er DEGRE: ax + b = 0*/
 void equation_premier_degre() {
     double a, b;
-    printf("\n=== �quation du premier degr� ===\n");
+    printf("\n=== equation du premier degre ===\n");
     printf("Entrez a et b : ");
     scanf("%lf %lf", &a, &b);
 
@@ -33,10 +33,10 @@ void equation_premier_degre() {
     }
 }
 
-/* �QUATION 2nd DEGR� COMPLEXE : ax� + bx + c = 0*/
+/* EQUATION 2nd DEGRE COMPLEXE : ax2 + bx + c = 0*/
 void equation_second_degre_complexe() {
     double a, b, c;
-    printf("\n=== �quation du second degr� (complexe) ===\n");
+    printf("\n=== Equation du second degre(complexe) ===\n");
     printf("Entrez a, b, c : ");
     scanf("%lf %lf %lf", &a, &b, &c);
 
@@ -55,15 +55,15 @@ void equation_second_degre_complexe() {
     }
 }
 
-/*�QUATION 3e DEGR� COMPLEXE : ax� + bx� + cx + d = 0*/
+/*EQUATION 3e DEGRE COMPLEXE : ax3 + bx2 + cx + d = 0*/
 void equation_troisieme_degre_complexe() {
     double a, b, c, d;
-    printf("\n=== �quation du troisi�me degr� (complexe) ===\n");
+    printf("\n=== equation du troisieme degre (complexe) ===\n");
     printf("Entrez a, b, c, d : ");
     scanf("%lf %lf %lf %lf", &a, &b, &c, &d);
 
     if (a == 0) {
-        printf("Ce n'est pas une �quation du troisi�me degr�.\n");
+        printf("Ce n'est pas une equation du troisieme degre.\n");
         return;
     }
 
@@ -110,7 +110,7 @@ void equation_troisieme_degre_complexe() {
         double x2 = t*cos((phi+2*M_PI)/3) - A/3;
         double x3 = t*cos((phi+4*M_PI)/3) - A/3;
 
-        printf("Trois solutions r�elles :\n");
+        printf("Trois solutions reelles :\n");
         printf("x1 = %.4lf\n", x1);
         printf("x2 = %.4lf\n", x2);
         printf("x3 = %.4lf\n", x3);
@@ -118,11 +118,11 @@ void equation_troisieme_degre_complexe() {
 }
 
 /*
-   SYST�ME 2x2
+   SYSTeME 2x2
     */
 void systeme_2x2() {
     double a,b,c,d,e,f;
-    printf("\n=== Syst�me 2x2 ===\n");
+    printf("\n=== Systeme 2x2 ===\n");
     printf("Entrez a b c d e f : ");
     scanf("%lf %lf %lf %lf %lf %lf", &a,&b,&c,&d,&e,&f);
 
@@ -132,14 +132,14 @@ void systeme_2x2() {
 }
 
 /*
-   SYST�ME 3x3 (Cramer)
+   SYSTEME 3x3 (Cramer)
    */
 void systeme_3x3() {
     double a1,b1,c1,d1;
     double a2,b2,c2,d2;
     double a3,b3,c3,d3;
 
-    printf("\n=== Syst�me 3x3 ===\n");
+    printf("\n=== Systeme 3x3 ===\n");
     printf("Entrez a1 b1 c1 d1 : ");
     scanf("%lf %lf %lf %lf", &a1,&b1,&c1,&d1);
     printf("Entrez a2 b2 c2 d2 : ");
@@ -183,11 +183,11 @@ int main() {
 
     do {
         printf("\n=== MENU ===\n");
-        printf("1. �quation du premier degr�\n");
-        printf("2. �quation du second degr� complexe\n");
-        printf("3. �quation du troisi�me degr� complexe\n");
-        printf("4. Syst�me 2x2\n");
-        printf("5. Syst�me 3x3\n");
+        printf("1. equation du premier degre\n");
+        printf("2. equation du second degre complexe\n");
+        printf("3. equation du troisieme degre complexe\n");
+        printf("4. Systeme 2x2\n");
+        printf("5. Systeme 3x3\n");
         printf("6. Quitter\n");
         printf("Votre choix : ");
         scanf("%d", &choix);
