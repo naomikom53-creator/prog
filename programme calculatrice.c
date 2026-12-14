@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <math.h>
-
+ #include <complex.h>
 /* STRUCTURE POUR LES NOMBRES COMPLEXES*/
 typedef struct {
     double re;
@@ -18,25 +18,25 @@ void print_complex(Complex z) {
         printf("%.4lf - %.4lfi", z.re, -z.im);
 }
 
-/* ÉQUATION 1er DEGRÉ : ax + b = 0*/
+/* ï¿½QUATION 1er DEGRï¿½ : ax + b = 0*/
 void equation_premier_degre() {
     double a, b;
-    printf("\n=== Équation du premier degré ===\n");
+    printf("\n=== ï¿½quation du premier degrï¿½ ===\n");
     printf("Entrez a et b : ");
     scanf("%lf %lf", &a, &b);
 
     if (a == 0) {
-        if (b == 0) printf("Infinité de solutions.\n");
+        if (b == 0) printf("Infinitï¿½ de solutions.\n");
         else printf("Aucune solution.\n");
     } else {
         printf("Solution : x = %.4lf\n", -b / a);
     }
 }
 
-/* ÉQUATION 2nd DEGRÉ COMPLEXE : ax² + bx + c = 0*/
+/* ï¿½QUATION 2nd DEGRï¿½ COMPLEXE : axï¿½ + bx + c = 0*/
 void equation_second_degre_complexe() {
     double a, b, c;
-    printf("\n=== Équation du second degré (complexe) ===\n");
+    printf("\n=== ï¿½quation du second degrï¿½ (complexe) ===\n");
     printf("Entrez a, b, c : ");
     scanf("%lf %lf %lf", &a, &b, &c);
 
@@ -45,7 +45,7 @@ void equation_second_degre_complexe() {
     if (delta >= 0) {
         double x1 = (-b + sqrt(delta)) / (2*a);
         double x2 = (-b - sqrt(delta)) / (2*a);
-        printf("Solutions réelles : x1 = %.4lf, x2 = %.4lf\n", x1, x2);
+        printf("Solutions rï¿½elles : x1 = %.4lf, x2 = %.4lf\n", x1, x2);
     } else {
         double re = -b / (2*a);
         double im = sqrt(-delta) / (2*a);
@@ -55,15 +55,15 @@ void equation_second_degre_complexe() {
     }
 }
 
-/*ÉQUATION 3e DEGRÉ COMPLEXE : ax³ + bx² + cx + d = 0*/
+/*ï¿½QUATION 3e DEGRï¿½ COMPLEXE : axï¿½ + bxï¿½ + cx + d = 0*/
 void equation_troisieme_degre_complexe() {
     double a, b, c, d;
-    printf("\n=== Équation du troisième degré (complexe) ===\n");
+    printf("\n=== ï¿½quation du troisiï¿½me degrï¿½ (complexe) ===\n");
     printf("Entrez a, b, c, d : ");
     scanf("%lf %lf %lf %lf", &a, &b, &c, &d);
 
     if (a == 0) {
-        printf("Ce n'est pas une équation du troisième degré.\n");
+        printf("Ce n'est pas une ï¿½quation du troisiï¿½me degrï¿½.\n");
         return;
     }
 
@@ -86,7 +86,7 @@ void equation_troisieme_degre_complexe() {
         Complex x2 = make_complex(-(u+v)/2 - A/3, (u - v)*sqrt(3)/2);
         Complex x3 = make_complex(-(u+v)/2 - A/3, -(u - v)*sqrt(3)/2);
 
-        printf("Une solution réelle : x1 = %.4lf\n", x1);
+        printf("Une solution rï¿½elle : x1 = %.4lf\n", x1);
         printf("Deux solutions complexes :\n");
         printf("x2 = "); print_complex(x2); printf("\n");
         printf("x3 = "); print_complex(x3); printf("\n");
@@ -96,7 +96,7 @@ void equation_troisieme_degre_complexe() {
         double x1 = 2*u - A/3;
         double x2 = -u - A/3;
 
-        printf("Solutions réelles multiples :\n");
+        printf("Solutions rï¿½elles multiples :\n");
         printf("x1 = %.4lf\n", x1);
         printf("x2 = %.4lf\n", x2);
         printf("x3 = %.4lf\n", x2);
@@ -110,7 +110,7 @@ void equation_troisieme_degre_complexe() {
         double x2 = t*cos((phi+2*M_PI)/3) - A/3;
         double x3 = t*cos((phi+4*M_PI)/3) - A/3;
 
-        printf("Trois solutions réelles :\n");
+        printf("Trois solutions rï¿½elles :\n");
         printf("x1 = %.4lf\n", x1);
         printf("x2 = %.4lf\n", x2);
         printf("x3 = %.4lf\n", x3);
@@ -118,11 +118,11 @@ void equation_troisieme_degre_complexe() {
 }
 
 /*
-   SYSTÈME 2x2
+   SYSTï¿½ME 2x2
     */
 void systeme_2x2() {
     double a,b,c,d,e,f;
-    printf("\n=== Système 2x2 ===\n");
+    printf("\n=== Systï¿½me 2x2 ===\n");
     printf("Entrez a b c d e f : ");
     scanf("%lf %lf %lf %lf %lf %lf", &a,&b,&c,&d,&e,&f);
 
@@ -132,14 +132,14 @@ void systeme_2x2() {
 }
 
 /*
-   SYSTÈME 3x3 (Cramer)
+   SYSTï¿½ME 3x3 (Cramer)
    */
 void systeme_3x3() {
     double a1,b1,c1,d1;
     double a2,b2,c2,d2;
     double a3,b3,c3,d3;
 
-    printf("\n=== Système 3x3 ===\n");
+    printf("\n=== Systï¿½me 3x3 ===\n");
     printf("Entrez a1 b1 c1 d1 : ");
     scanf("%lf %lf %lf %lf", &a1,&b1,&c1,&d1);
     printf("Entrez a2 b2 c2 d2 : ");
@@ -183,11 +183,11 @@ int main() {
 
     do {
         printf("\n=== MENU ===\n");
-        printf("1. Équation du premier degré\n");
-        printf("2. Équation du second degré complexe\n");
-        printf("3. Équation du troisième degré complexe\n");
-        printf("4. Système 2x2\n");
-        printf("5. Système 3x3\n");
+        printf("1. ï¿½quation du premier degrï¿½\n");
+        printf("2. ï¿½quation du second degrï¿½ complexe\n");
+        printf("3. ï¿½quation du troisiï¿½me degrï¿½ complexe\n");
+        printf("4. Systï¿½me 2x2\n");
+        printf("5. Systï¿½me 3x3\n");
         printf("6. Quitter\n");
         printf("Votre choix : ");
         scanf("%d", &choix);
