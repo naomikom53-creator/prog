@@ -39,7 +39,10 @@ void equation_second_degre_complexe() {
     printf("\n=== Equation du second degre(complexe) ===\n");
     printf("Entrez a, b, c : ");
     scanf("%lf %lf %lf", &a, &b, &c);
-
+if (a == 0) {
+        printf("Ce n'est pas une equation du second degre.\n");
+        return;
+    }
     double delta = b*b - 4*a*c;
 
     if (delta >= 0) {
