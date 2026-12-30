@@ -18,6 +18,17 @@ void print_complex(Complex z) {
         printf("%.4lf - %.4lfi", z.re, -z.im);
 }
 
+/* MODIFICATION 1 : Verifier la validite des donnees saisies */
+
+int lire_double(double *x) {
+    if (scanf("%lf", x) != 1) {
+        printf("Erreur : tape un nombre !\n");
+        while (getchar() != '\n');
+        return 0;
+    }
+    return 1;
+}
+
 /* EQUATION 1er DEGRE: ax + b = 0*/
 void equation_premier_degre() {
     double a, b;
