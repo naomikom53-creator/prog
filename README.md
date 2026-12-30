@@ -1,11 +1,11 @@
 Projet en langage c réalisé par naomi
 
 // ce que fait  le programme 
-    1:equation_premier_degre(); break;
-    2:equation_second_degre_complexe(); break;
-    3:equation_troisieme_degre_complexe(); break;
-    4: systeme_2x2(); 
-    5: systeme_3x3(); 
+ 1:equation_premier_degre(); 
+ 2:equation_second_degre_complexe(); 
+ 3:equation_troisieme_degre_complexe(); 
+4: systeme_2x2(); 
+5: systeme_3x3(); 
 
 // Comment compilé le programme 
     compilé avec:
