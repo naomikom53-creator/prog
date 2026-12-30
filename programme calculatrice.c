@@ -22,7 +22,7 @@ void print_complex(Complex z) {
 
 int lire_double(double *x) {
     if (scanf("%lf", x) != 1) {
-        printf("Erreur :   tape un nombre !\n");
+        printf("Erreur:tape un nombre !\n");
         while (getchar() != '\n');
         return 0;
     }
