@@ -206,6 +206,15 @@ int main() {
         printf("Votre choix : ");
         scanf("%d", &choix);
 
+
+        /* MODIFICATION 1 : Verifier la saisie du choix */
+        if (scanf("%d", &choix) != 1) {
+            printf("Erreur : tape un nombre !\n");
+            while (getchar() != '\n');
+            choix = -1;
+            continue;
+        }
+
         switch (choix) {
             case 1: equation_premier_degre(); break;
             case 2: equation_second_degre_complexe(); break;
