@@ -179,7 +179,7 @@ void systeme_3x3() {
    MENU PRINCIPAL
     */
 int main() {
-    int choix;
+    float choix;
 
     do {
         printf("\n=== MENU ===\n");
@@ -190,7 +190,7 @@ int main() {
         printf("5. Systeme 3x3\n");
         printf("6. Quitter\n");
         printf("Votre choix : ");
-        scanf("%d", &choix);
+        scanf("%f", &choix);
 
         switch (choix) {
             case 1: equation_premier_degre(); break;
